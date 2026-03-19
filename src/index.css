@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-brand-dark text-white font-body overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .clip-path-slant {
+    clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%);
+  }
+}
+
+/* Custom styles for SVG zones */
+.sneaker-zone {
+  @apply transition-colors duration-300 ease-in-out cursor-pointer;
+}
+
+.sneaker-zone:hover {
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.5));
+}
+
+.sneaker-zone.active {
+  filter: drop-shadow(0 0 8px rgba(255, 107, 0, 0.8));
+  stroke: rgba(255, 107, 0, 0.8);
+  stroke-width: 2px;
+}
